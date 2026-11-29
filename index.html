@@ -9,7 +9,7 @@
   <style>
     body {
       margin: 0;
-      background: white;
+      background: #ffffff;
       color: #222;
       font-family: Arial, Helvetica, sans-serif;
       font-size: 17px;
@@ -17,7 +17,7 @@
     }
 
     main {
-      max-width: 760px;
+      max-width: 780px;
       margin: 70px auto;
       padding: 0 24px;
     }
@@ -40,7 +40,7 @@
     }
 
     p {
-      margin: 10px 0;
+      margin: 12px 0;
     }
 
     .position {
@@ -53,7 +53,7 @@
     }
 
     .links a {
-      margin-right: 15px;
+      margin-right: 16px;
     }
 
     a {
@@ -68,6 +68,14 @@
     ul {
       padding-left: 22px;
       margin-top: 8px;
+    }
+
+    .paper {
+      margin-bottom: 22px;
+    }
+
+    .paper-title {
+      font-weight: 600;
     }
 
     footer {
@@ -105,9 +113,6 @@
     <div class="links">
       <a href="mailto:YOUR_EMAIL@northwestern.edu">Email</a>
       <a href="cv.pdf">CV</a>
-      <!--
-      <a href="YOUR_GOOGLE_SCHOLAR_URL">Google Scholar</a>
-      -->
     </div>
   </header>
 
@@ -116,17 +121,37 @@
     <h2>About</h2>
 
     <p>
-      I am a PhD student in Computer Science at
-      <a href="https://www.northwestern.edu/">Northwestern University</a>.
-      My research interests are in randomized algorithms and probabilistic
-      methods in theoretical computer science.
+      I am a first-year PhD student in Computer Science at
+      <a href="https://www.northwestern.edu/">Northwestern University</a>,
+      advised by
+      <a href="https://sidhanthm.com/">Prof. Sidhanth Mohanty</a>.
+      Before that, I received my Bachelor's degree in Mathematics from the
+      <a href="https://en.ustc.edu.cn/">University of Science and Technology of China</a>
+      (USTC), School of the Gifted Young.
     </p>
 
     <p>
-      I am interested in understanding how simple local random processes
-      can produce objects with strong global properties, and how such
-      probabilistic ideas can be turned into efficient algorithms with
-      rigorous guarantees.
+      During my undergraduate studies, I mainly worked on
+      <strong>graph algorithms</strong>.
+      I worked with
+      <a href="https://sites.google.com/site/thsaranurak/">Prof. Thatchaphol Saranurak</a>
+      on directed graph algorithms and with
+      <a href="https://pepy.github.io/">Prof. Pan Peng</a>
+      on local computation algorithms for graph spanners.
+    </p>
+
+    <p>
+      My research interests broadly lie in
+      <strong>theoretical computer science</strong>, especially in
+      <strong>randomized algorithms, probabilistic methods, and spectral graph theory</strong>.
+      I am interested in understanding how randomness can be used to design
+      efficient algorithms and construct combinatorial objects with strong
+      global properties.
+    </p>
+
+    <p>
+      I am also interested in <strong>artificial intelligence</strong>
+      and am currently broadening my background in the area as I begin my PhD.
     </p>
   </section>
 
@@ -138,36 +163,24 @@
       <li>Randomized Algorithms</li>
       <li>Probabilistic Methods</li>
       <li>Spectral Graph Theory</li>
+      <li>Graph Algorithms</li>
     </ul>
   </section>
 
 
   <section>
-    <h2>Research</h2>
+  <h2>Preprints</h2>
 
-    <p>
-      My current work studies efficient constructions of sparse graphs
-      with strong spectral and expansion properties. In particular, I am
-      interested in randomized constructions related to near-Ramanujan
-      graphs and in extending these ideas to more general weighted settings.
-    </p>
-  </section>
+  <div class="paper">
+    <span class="paper-title">
+      Incremental Directed Minimum Cut by Dynamizing Gabow's Algorithm
+    </span>
+    <br>
+    Thatchaphol Saranurak, Kaiyang Xie, and Zhaienhe Zhou.
+    <a href="https://arxiv.org/abs/2608.16382">[arXiv]</a>
+  </div>
 
-
-  <!--
-  Uncomment this section later when you have papers to list.
-
-  <section>
-    <h2>Publications</h2>
-
-    <p>
-      <strong>Paper Title</strong><br>
-      Author 1, Author 2, Kaiyang Xie.<br>
-      Conference Name, Year.
-    </p>
-  </section>
-  -->
-
+</section>
 
   <footer>
     Last updated: November 2026
