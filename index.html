@@ -17,43 +17,9 @@
     }
 
     main {
-      max-width: 780px;
-      margin: 70px auto;
-      padding: 0 24px;
-    }
-
-    h1 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 38px;
-      font-weight: normal;
-      margin: 0 0 8px 0;
-    }
-
-    h2 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 23px;
-      font-weight: normal;
-      margin-top: 42px;
-      margin-bottom: 12px;
-      border-bottom: 1px solid #ddd;
-      padding-bottom: 4px;
-    }
-
-    p {
-      margin: 12px 0;
-    }
-
-    .position {
-      color: #555;
-      margin-bottom: 16px;
-    }
-
-    .links {
-      margin: 18px 0 30px 0;
-    }
-
-    .links a {
-      margin-right: 16px;
+      max-width: 850px;
+      margin: 65px auto;
+      padding: 0 25px;
     }
 
     a {
@@ -65,17 +31,87 @@
       text-decoration: underline;
     }
 
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 40px;
+      font-weight: normal;
+      margin: 0 0 7px 0;
+    }
+
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 23px;
+      font-weight: normal;
+      margin-top: 42px;
+      margin-bottom: 12px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    p {
+      margin: 11px 0;
+    }
+
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 40px;
+    }
+
+    .intro {
+      flex: 1;
+    }
+
+    .photo {
+      width: 190px;
+      flex-shrink: 0;
+    }
+
+    .photo img {
+      width: 100%;
+      height: auto;
+      border-radius: 3px;
+      display: block;
+    }
+
+    .position {
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+    .contact {
+      margin-top: 14px;
+      color: #444;
+    }
+
+    .contact div {
+      margin: 2px 0;
+    }
+
+    .links {
+      margin-top: 15px;
+    }
+
+    .links a {
+      margin-right: 16px;
+    }
+
     ul {
       padding-left: 22px;
       margin-top: 8px;
     }
 
     .paper {
-      margin-bottom: 22px;
+      margin-bottom: 20px;
     }
 
     .paper-title {
       font-weight: 600;
+    }
+
+    .talk {
+      margin-bottom: 18px;
     }
 
     footer {
@@ -86,13 +122,22 @@
       font-size: 14px;
     }
 
-    @media (max-width: 600px) {
+    @media (max-width: 650px) {
       main {
-        margin: 40px auto;
+        margin: 35px auto;
+      }
+
+      .top {
+        flex-direction: column-reverse;
+        gap: 20px;
+      }
+
+      .photo {
+        width: 160px;
       }
 
       h1 {
-        font-size: 32px;
+        font-size: 34px;
       }
     }
   </style>
@@ -102,22 +147,47 @@
 
 <main>
 
-  <header>
-    <h1>Kaiyang Xie</h1>
+  <div class="top">
 
-    <div class="position">
-      PhD Student in Computer Science<br>
-      Northwestern University
+    <div class="intro">
+
+      <h1>Kaiyang Xie</h1>
+
+      <div class="position">
+        PhD Student in Computer Science<br>
+        Northwestern University
+      </div>
+
+      <div class="contact">
+        <div>
+          <strong>Office:</strong> Mudd Hall, Northwestern University
+        </div>
+
+        <div>
+          <strong>Email:</strong>
+          <a href="mailto:YOUR_EMAIL@northwestern.edu">
+            YOUR_EMAIL@northwestern.edu
+          </a>
+        </div>
+      </div>
+
+      <div class="links">
+        <a href="cv.pdf">CV</a>
+        <!-- Add Google Scholar later if needed -->
+      </div>
+
     </div>
 
-    <div class="links">
-      <a href="mailto:YOUR_EMAIL@northwestern.edu">Email</a>
-      <a href="cv.pdf">CV</a>
+
+    <div class="photo">
+      <img src="photo.jpg" alt="Kaiyang Xie">
     </div>
-  </header>
+
+  </div>
 
 
   <section>
+
     <h2>About</h2>
 
     <p>
@@ -126,7 +196,9 @@
       advised by
       <a href="https://sidhanthm.com/">Prof. Sidhanth Mohanty</a>.
       Before that, I received my Bachelor's degree in Mathematics from the
-      <a href="https://en.ustc.edu.cn/">University of Science and Technology of China</a>
+      <a href="https://en.ustc.edu.cn/">
+        University of Science and Technology of China
+      </a>
       (USTC), School of the Gifted Young.
     </p>
 
@@ -134,16 +206,22 @@
       During my undergraduate studies, I mainly worked on
       <strong>graph algorithms</strong>.
       I worked with
-      <a href="https://sites.google.com/site/thsaranurak/">Prof. Thatchaphol Saranurak</a>
+      <a href="https://sites.google.com/site/thsaranurak/">
+        Prof. Thatchaphol Saranurak
+      </a>
       on directed graph algorithms and with
-      <a href="https://pepy.github.io/">Prof. Pan Peng</a>
+      <a href="https://pepy.github.io/">
+        Prof. Pan Peng
+      </a>
       on local computation algorithms for graph spanners.
     </p>
 
     <p>
       My research interests broadly lie in
       <strong>theoretical computer science</strong>, especially in
-      <strong>randomized algorithms, probabilistic methods, and spectral graph theory</strong>.
+      <strong>
+        randomized algorithms, probabilistic methods, and spectral graph theory
+      </strong>.
       I am interested in understanding how randomness can be used to design
       efficient algorithms and construct combinatorial objects with strong
       global properties.
@@ -153,10 +231,12 @@
       I am also interested in <strong>artificial intelligence</strong>
       and am currently broadening my background in the area as I begin my PhD.
     </p>
+
   </section>
 
 
   <section>
+
     <h2>Research Interests</h2>
 
     <ul>
@@ -165,22 +245,52 @@
       <li>Spectral Graph Theory</li>
       <li>Graph Algorithms</li>
     </ul>
+
   </section>
 
 
   <section>
-  <h2>Preprints</h2>
 
-  <div class="paper">
-    <span class="paper-title">
-      Incremental Directed Minimum Cut by Dynamizing Gabow's Algorithm
-    </span>
-    <br>
-    Thatchaphol Saranurak, Kaiyang Xie, and Zhaienhe Zhou.
-    <a href="https://arxiv.org/abs/2608.16382">[arXiv]</a>
-  </div>
+    <h2>Preprints</h2>
 
-</section>
+    <div class="paper">
+
+      <span class="paper-title">
+        Incremental Directed Minimum Cut by Dynamizing Gabow's Algorithm
+      </span>
+
+      <br>
+
+      Thatchaphol Saranurak, Kaiyang Xie, and Zhaienhe Zhou.
+
+      <br>
+
+      <a href="https://arxiv.org/abs/2608.16382">[arXiv]</a>
+
+    </div>
+
+  </section>
+
+
+  <section>
+
+    <h2>Talks</h2>
+
+    <!--
+    Example:
+
+    <div class="talk">
+      <span class="paper-title">
+        Title of Your Talk
+      </span>
+      <br>
+      Northwestern University, 2026.
+      <a href="talks/my-talk.pdf">[slides]</a>
+    </div>
+    -->
+
+  </section>
+
 
   <footer>
     Last updated: November 2026
